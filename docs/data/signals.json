@@ -1,50 +1,14 @@
 {
-  "generated_at": "2026-12-09T07:02:08.679992+00:00",
+  "generated_at": "2026-12-10T10:43:22.137979+00:00",
   "data_policy": "Unverified squeeze/catalyst metrics are never inferred. Scores are research heuristics, not win probabilities.",
   "signals": [
     {
       "ticker": "AMC",
-      "date": "2026-12-08",
-      "price": 3.29,
-      "rvol": 0.78,
-      "rsi": 56.6,
-      "score": 30,
-      "strategy": "watch",
-      "qualified": false,
-      "short_data_verified": false,
-      "catalyst_verified": false
-    },
-    {
-      "ticker": "SOFI",
-      "date": "2026-12-08",
-      "price": 13.08,
-      "rvol": 1.63,
-      "rsi": 39.2,
-      "score": 8,
-      "strategy": "watch",
-      "qualified": false,
-      "short_data_verified": false,
-      "catalyst_verified": false
-    },
-    {
-      "ticker": "UPST",
-      "date": "2026-12-08",
-      "price": 17.38,
-      "rvol": 0.57,
-      "rsi": 39.4,
-      "score": 0,
-      "strategy": "watch",
-      "qualified": false,
-      "short_data_verified": false,
-      "catalyst_verified": false
-    },
-    {
-      "ticker": "LCID",
-      "date": "2026-12-08",
-      "price": 2.32,
-      "rvol": 0.89,
-      "rsi": 33.9,
-      "score": 0,
+      "date": "2026-12-09",
+      "price": 3.57,
+      "rvol": 1.39,
+      "rsi": 63.7,
+      "score": 45,
       "strategy": "watch",
       "qualified": false,
       "short_data_verified": false,
@@ -52,10 +16,46 @@
     },
     {
       "ticker": "RIVN",
-      "date": "2026-12-08",
-      "price": 11.84,
-      "rvol": 0.98,
-      "rsi": 44.4,
+      "date": "2026-12-09",
+      "price": 10.81,
+      "rvol": 2.05,
+      "rsi": 35.4,
+      "score": 14,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "LCID",
+      "date": "2026-12-09",
+      "price": 2.57,
+      "rvol": 1.63,
+      "rsi": 41.9,
+      "score": 8,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "SOFI",
+      "date": "2026-12-09",
+      "price": 13.33,
+      "rvol": 1.39,
+      "rsi": 42.1,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "UPST",
+      "date": "2026-12-09",
+      "price": 17.27,
+      "rvol": 0.76,
+      "rsi": 38.8,
       "score": 0,
       "strategy": "watch",
       "qualified": false,
@@ -66,41 +66,41 @@
   "squeeze_watch": [
     {
       "ticker": "LCID",
-      "short_percent_float": 61.38,
-      "days_to_cover": 7.62,
-      "relative_volume": 0.89,
-      "watch": true,
-      "data_status": "Unverified publication timestamp; informational only"
-    },
-    {
-      "ticker": "UPST",
-      "short_percent_float": 32.58,
-      "days_to_cover": 5.53,
-      "relative_volume": 0.57,
-      "watch": true,
-      "data_status": "Unverified publication timestamp; informational only"
-    },
-    {
-      "ticker": "SOFI",
-      "short_percent_float": 15.69,
-      "days_to_cover": 3.54,
+      "short_percent_float": 64.05,
+      "days_to_cover": 7.75,
       "relative_volume": 1.63,
       "watch": true,
       "data_status": "Unverified publication timestamp; informational only"
     },
     {
+      "ticker": "UPST",
+      "short_percent_float": 30.92,
+      "days_to_cover": 4.89,
+      "relative_volume": 0.76,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "SOFI",
+      "short_percent_float": 15.8,
+      "days_to_cover": 4.02,
+      "relative_volume": 1.39,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
       "ticker": "RIVN",
-      "short_percent_float": 15.52,
-      "days_to_cover": 5.94,
-      "relative_volume": 0.98,
+      "short_percent_float": 15.03,
+      "days_to_cover": 5.25,
+      "relative_volume": 2.05,
       "watch": true,
       "data_status": "Unverified publication timestamp; informational only"
     },
     {
       "ticker": "AMC",
-      "short_percent_float": 4.01,
-      "days_to_cover": 1.52,
-      "relative_volume": 0.78,
+      "short_percent_float": 4.07,
+      "days_to_cover": 1.51,
+      "relative_volume": 1.39,
       "watch": false,
       "data_status": "Unverified publication timestamp; informational only"
     }
