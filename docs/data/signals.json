@@ -1,7 +1,129 @@
 {
-  "generated_at": "2026-12-16T09:56:55.180762+00:00",
+  "generated_at": "2026-12-17T02:43:43.065439+00:00",
   "data_policy": "Unverified squeeze/catalyst metrics are never inferred. Scores are research heuristics, not win probabilities.",
-  "signals": [],
-  "squeeze_watch": [],
+  "signals": [
+    {
+      "ticker": "AMC",
+      "date": "2026-12-16",
+      "price": 3.49,
+      "rvol": 1.75,
+      "rsi": 54.9,
+      "score": 38,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "GME",
+      "date": "2026-12-16",
+      "price": 20.85,
+      "rvol": 0.95,
+      "rsi": 27.8,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "SOFI",
+      "date": "2026-12-16",
+      "price": 11.98,
+      "rvol": 0.95,
+      "rsi": 32.8,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "UPST",
+      "date": "2026-12-16",
+      "price": 16.46,
+      "rvol": 1.36,
+      "rsi": 38.9,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "LCID",
+      "date": "2026-12-16",
+      "price": 2.77,
+      "rvol": 0.64,
+      "rsi": 47.6,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    },
+    {
+      "ticker": "RIVN",
+      "date": "2026-12-16",
+      "price": 11.65,
+      "rvol": 0.88,
+      "rsi": 45.9,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    }
+  ],
+  "squeeze_watch": [
+    {
+      "ticker": "LCID",
+      "short_percent_float": 64.05,
+      "days_to_cover": 7.75,
+      "relative_volume": 0.64,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "UPST",
+      "short_percent_float": 30.92,
+      "days_to_cover": 4.89,
+      "relative_volume": 1.36,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "SOFI",
+      "short_percent_float": 15.8,
+      "days_to_cover": 4.02,
+      "relative_volume": 0.95,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "RIVN",
+      "short_percent_float": 15.03,
+      "days_to_cover": 5.25,
+      "relative_volume": 0.88,
+      "watch": true,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "GME",
+      "short_percent_float": 9.35,
+      "days_to_cover": 6.27,
+      "relative_volume": 0.95,
+      "watch": false,
+      "data_status": "Unverified publication timestamp; informational only"
+    },
+    {
+      "ticker": "AMC",
+      "short_percent_float": 4.07,
+      "days_to_cover": 1.51,
+      "relative_volume": 1.75,
+      "watch": false,
+      "data_status": "Unverified publication timestamp; informational only"
+    }
+  ],
   "errors": []
 }
