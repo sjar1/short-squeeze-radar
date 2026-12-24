@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-23T02:49:38.980343+00:00",
+  "generated_at": "2026-12-24T02:53:48.846571+00:00",
   "data_policy": "Unverified squeeze/catalyst metrics are never inferred. Scores are research heuristics, not win probabilities.",
-  "signals": [],
-  "squeeze_watch": [],
+  "signals": [
+    {
+      "ticker": "GME",
+      "date": "2026-12-23",
+      "price": 21.4,
+      "rvol": 0.72,
+      "rsi": 37.7,
+      "score": 0,
+      "strategy": "watch",
+      "qualified": false,
+      "short_data_verified": false,
+      "catalyst_verified": false
+    }
+  ],
+  "squeeze_watch": [
+    {
+      "ticker": "GME",
+      "short_percent_float": 9.35,
+      "days_to_cover": 6.27,
+      "relative_volume": 0.72,
+      "watch": false,
+      "data_status": "Unverified publication timestamp; informational only"
+    }
+  ],
   "errors": []
 }
