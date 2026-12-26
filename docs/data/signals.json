@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:44:17.834925+00:00",
+  "generated_at": "2026-12-26T02:34:23.142776+00:00",
   "data_policy": "Unverified squeeze/catalyst metrics are never inferred. Scores are research heuristics, not win probabilities.",
   "signals": [
     {
@@ -110,16 +110,16 @@
     },
     {
       "ticker": "GME",
-      "short_percent_float": 9.35,
-      "days_to_cover": 6.27,
+      "short_percent_float": 9.73,
+      "days_to_cover": 5.05,
       "relative_volume": 0.62,
       "watch": false,
       "data_status": "Unverified publication timestamp; informational only"
     },
     {
       "ticker": "AMC",
-      "short_percent_float": 4.07,
-      "days_to_cover": 1.51,
+      "short_percent_float": 4.1,
+      "days_to_cover": 1.65,
       "relative_volume": 0.84,
       "watch": false,
       "data_status": "Unverified publication timestamp; informational only"
